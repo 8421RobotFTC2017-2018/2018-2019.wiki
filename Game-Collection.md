@@ -15,7 +15,7 @@ Some videos are general ideas about building FTC robot. Some videos are specific
 * List of Collection mechanism. https://www.youtube.com/watch?v=RCfMzZY3lC0&index=7&list=PLfGq2qfxaaP8cjpbo32DYzF41TEtxH6o5
 * RI30H: https://www.youtube.com/watch?v=MGO4N7L3Hj8
 
-## Air Lift
+## Lifting
 
 * https://www.youtube.com/watch?v=_j3A5QbBdUU&index=2&list=PLfGq2qfxaaP8cjpbo32DYzF41TEtxH6o5
 * Team 8644 Lifting mechanism: https://www.youtube.com/watch?v=gdyxrY-SNh4
