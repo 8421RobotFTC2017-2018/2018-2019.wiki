@@ -11,7 +11,7 @@ Some videos are general ideas about building FTC robot. Some videos are specific
 ## Intake
 
 * RI3D: A lot of details on the intake and airlift. https://www.youtube.com/watch?v=ceeMuPOFRb4
-* Team 7182's RI3D: https://www.youtube.com/watch?v=HhQyQXntn8M&t=2s
+* Team 7182's RI3D: https://www.youtube.com/watch?v=HhQyQXntn8M&t=2s I like the simplicity and agility of this design.
 * List of Collection mechanism. https://www.youtube.com/watch?v=RCfMzZY3lC0&index=7&list=PLfGq2qfxaaP8cjpbo32DYzF41TEtxH6o5
 * RI30H: https://www.youtube.com/watch?v=MGO4N7L3Hj8
 
