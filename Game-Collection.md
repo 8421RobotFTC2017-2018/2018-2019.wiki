@@ -19,4 +19,4 @@ Some videos are general ideas about building FTC robot. Some videos are specific
 
 * https://www.youtube.com/watch?v=_j3A5QbBdUU&index=2&list=PLfGq2qfxaaP8cjpbo32DYzF41TEtxH6o5
 * Team 8644 Lifting mechanism: https://www.youtube.com/watch?v=gdyxrY-SNh4
-
+* Team 12645 Lifting mechanism: https://www.youtube.com/watch?v=TpCnGLkPfMw
