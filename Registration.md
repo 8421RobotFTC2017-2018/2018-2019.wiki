@@ -1,3 +1,4 @@
+http://www.newjerseyftc.com/upcoming-events.html
 
 Preferred Early Season Meet
 *         (X) 11/10/18 Saturday Meet - FTC @ Brunswick Eruption NBHS; North Brunswick, NJ
