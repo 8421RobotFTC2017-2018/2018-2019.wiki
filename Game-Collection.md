@@ -1,3 +1,4 @@
+Some videos are general ideas about building FTC robot. Some videos are specific to Rover Ruckus. Use your own discretion to learn.
 
 ## General Ideas
 
