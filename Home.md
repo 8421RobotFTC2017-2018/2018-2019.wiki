@@ -1,4 +1,4 @@
-Welcome to the 2018-2019 wiki of Tiger 8421.
+Welcome to the 2018-2019 wiki of Tiger 8421. We meet at TCS Piscataway NJ, every Thursday night and Saturday morning.
 
 ## Rover Ruckus
 
